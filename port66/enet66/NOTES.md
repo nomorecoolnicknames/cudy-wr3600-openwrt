@@ -27,11 +27,11 @@ blank lines and the reference citations the task requires).
 **Build (verified clean, including `W=1`, zero warnings):**
 
 ```sh
-make -C cudy_be3600/kernel-6.6/src/linux-6.6.93 \
-     O=cudy_be3600/kernel-6.6/build \
-     M=cudy_be3600/port66/enet66 \
+make -C kernel-6.6/src/linux-6.6.93 \
+     O=kernel-6.6/build \
+     M=port66/enet66 \
      ARCH=arm \
-     CROSS_COMPILE=cudy_be3600/gpl/openwrt/21.02/build_dir/toolchains/crosstools-arm_softfp-gcc-10.3-linux-4.19-glibc-2.32-binutils-2.36.1/bin/arm-buildroot-linux-gnueabi- \
+     CROSS_COMPILE=gpl/openwrt/21.02/build_dir/toolchains/crosstools-arm_softfp-gcc-10.3-linux-4.19-glibc-2.32-binutils-2.36.1/bin/arm-buildroot-linux-gnueabi- \
      modules
 ```
 
